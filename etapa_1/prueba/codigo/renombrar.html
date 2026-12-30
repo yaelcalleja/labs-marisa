@@ -1,8 +1,0 @@
-{% extends "base.html" %}
-{% block contenido %}
-<h1>Cambiar el nombre</h1>
-<form method="post">{% csrf_token %}
-  <label>Título <input name="titulo" value="{{ doc.titulo }}" maxlength="200" required></label>
-  <button>Guardar</button>
-</form>
-{% endblock %}

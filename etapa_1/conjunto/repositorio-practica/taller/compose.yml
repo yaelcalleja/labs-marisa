@@ -1,9 +1,0 @@
-services:
-  taller:
-    build: .
-    container_name: taller
-    hostname: servidor-practica
-    # Solo se puede entrar desde este mismo equipo.
-    ports:
-      - "192.168.22.84:2222:22"
-      - "192.168.22.84:8080:80"
