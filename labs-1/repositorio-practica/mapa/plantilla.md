@@ -63,12 +63,12 @@ Que problema resuleven:
 
 Cuales escenarios contemplamnos actualmente para los merge?:
 
-## Lo que todavía no tengo claro
-
-- 
-
 ## 4. Pull request
 
 Que son:
 
 Que problema resuelven:
+
+## Lo que todavía no tengo claro
+
+- 
