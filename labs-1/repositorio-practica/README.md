@@ -6,5 +6,6 @@ Siguiente sesión: por definir
 
 ## Carpetas
 
-- `mapa/`: el mapa del sistema explicado por cada quien
+- `mapa/`: el mapa del sistema en template
 - `tareas/`: una carpeta por persona
+- `labs/lab1.md`: El primer laboratorio = Conflictos en el Merge
