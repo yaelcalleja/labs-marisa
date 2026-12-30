@@ -1,19 +1,30 @@
-# Este es el archivo editable:
+# Este es el archivo editable
 
 ## Instrucciones
-1. Crea tu branch
-2. Edita este archivo en el recuadro de abajo
-3. Haz tu commit y push
-4. Abre tu pull request
+
+1. Clona el repositorio
+2. Crea tu branch: `git switch -c frase-tu-nombre`
+3. Escribe tu frase en el recuadro de abajo
+4. Haz tu commit y push
+5. Abre tu pull request y avísame
 
 ## A resolver
 
-Yo aceptaré sus PR en orden de llegada, el primer PR será aceptado como está, el segundo va a marcar conflicto de merge
+Cuando estén abiertos los dos PR, aceptaré el primero que llegó. El segundo va a marcar un conflicto de merge.
 
->[!tip] Ambos lo resuelven
->Pueden apoyarse de las diapositivas pero no usemos IA aun.
+> [!TIP]
+> Lo resuelven juntos, en la computadora de quien tiene el conflicto y desde la terminal, no con el botón de GitHub. Pueden apoyarse en las diapositivas, pero todavía sin IA.
 
-## Inserta tu frase aquí:
+En la rama del segundo PR:
+
+1. `git fetch`
+2. `git merge origin/main`
+3. Editen el archivo, borren las tres marcas y dejen las dos frases
+4. `git add`, `git commit` y `git push`
+
+**Está terminado cuando** `main` tiene las dos frases y ninguna marca `<<<<<<<`, `=======` o `>>>>>>>`.
+
+## Inserta tu frase aquí
 
 ```TEXT
 
